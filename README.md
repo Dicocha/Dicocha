@@ -1,15 +1,52 @@
-# 👋 Hi, I’m @Dicocha.
+# 👋 Hola, soy [Tu Nombre]
 
-I am a student permanent :nerd_face:, love to study things that like me, and all the projects I have below are a figment of my imagination.:smirk::thought_balloon:
+  
 
+Ingeniero Informático con interés en **desarrollo backend**, **análisis de datos** y **administración de sistemas Linux**.
 
-## 👀 Technologies:
+Me gusta aprender de forma autodidacta y construir proyectos prácticos que refuercen mis conocimientos técnicos.
 
-### :deciduous_tree: I know:
+En este perfil encontrarás proyectos personales enfocados en:
+
+- Automatización y scripting en Python
+- Desarrollo web backend
+- Análisis y procesamiento de datos
+- Redes y sistemas (Linux / CCNA)
+
+## 🛠 Tecnologías
+
+### Lenguajes
+
 - Python
-- MySQL
-- Git
+- C#
+- SQL
+
+### Desarrollo Web
+
+  
 - HTML
 - CSS
+- Django
+- .Net
+  
+### Sistemas y Herramientas
 
-My [Linkdin](https://www.linkedin.com/in/diego-esteban-coto-chaves-375096236/).
+
+- Linux
+- Git
+- Virtualenv
+
+
+## 📌 Proyectos Destacados
+
+  
+-  **DeckScrape LESCO** – Generador de mazos Anki mediante web scraping
+-  **E-commerce CRUD** – Aplicación web con autenticación y carrito
+-  **Chat en tiempo real** – Aplicación con WebSockets
+-  **Snake Game** – Juego clásico en Python con Tkinter
+
+
+## 🌐 Contacto
+
+- [Linkdin](https://www.linkedin.com/in/diego-esteban-coto-chaves-375096236/)
+- [Correo](diegocoto27@outlook.com)
