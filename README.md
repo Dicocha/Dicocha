@@ -1,52 +1,24 @@
-# 👋 Hola, soy Diego Coto
+# Hola, soy Diego Coto
 
-  
+Ingeniero Informático con interés en desarrollo backend, análisis de datos y administración de sistemas Linux. Aprendo de forma autodidacta y construyo proyectos prácticos que refuercen mis conocimientos técnicos.
 
-Ingeniero Informático con interés en **desarrollo backend**, **análisis de datos** y **administración de sistemas Linux**.
+## Tecnologías
 
-Me gusta aprender de forma autodidacta y construir proyectos prácticos que refuercen mis conocimientos técnicos.
+**Lenguajes:** Python, C#, SQL, HTML, CSS
 
-En este perfil encontrarás proyectos personales enfocados en:
+**Desarrollo y datos:** ASP.NET Core, Django, Entity Framework Core, Pandas
 
-- Automatización y scripting en Python
-- Desarrollo web backend
-- Análisis y procesamiento de datos
-- Redes y sistemas (Linux / CCNA)
+**Sistemas y herramientas:** Linux, Git, PostgreSQL, SQLite, Docker, GNU Stow
 
-## 🛠 Tecnologías
+## Proyectos destacados
 
-### Lenguajes
+- **NatacionApp** — Sistema de gestión para academia de natación en ASP.NET Core MVC 8.0: trazabilidad de clientes, control de asistencia por horario y recuperaciones de clases.
+- **Fallout Weapons ETL** — Pipeline ETL en Python que normaliza datos dispersos de la saga Fallout en una base relacional PostgreSQL.
+- **FedoraRice** — Dotfiles para Fedora con estética Gruvbox, portables entre GNOME y KDE mediante GNU Stow.
+- **Programación Avanzada Web** — Entregas del curso en .NET organizadas con Git: una rama por entrega y commits atómicos.
 
-- Python
-- C#
-- SQL
+## Contacto
 
-### Desarrollo Web
-
-  
-- HTML
-- CSS
-- Django
-- .Net
-  
-### Sistemas y Herramientas
-
-
-- Linux
-- Git
-- Virtualenv
-
-
-## 📌 Proyectos Destacados
-
-  
--  **DeckScrape LESCO** – Generador de mazos Anki mediante web scraping
--  **E-commerce CRUD** – Aplicación web con autenticación y carrito
--  **Chat en tiempo real** – Aplicación con WebSockets
--  **Snake Game** – Juego clásico en Python con Tkinter
-
-
-## 🌐 Contacto
-
-- [Linkdin](https://www.linkedin.com/in/diego-esteban-coto-chaves-375096236/)
-- [Correo](diegocoto27@outlook.com)
+- [LinkedIn](https://www.linkedin.com/in/diego-coto-375096236/)
+- [Correo](mailto:diegocoto27@outlook.com)
+- [GitHub](https://github.com/Dicocha)
